@@ -5,7 +5,7 @@ Simple Minecraft server mass scanner
 &nbsp;&nbsp;&nbsp;&nbsp; - valid java installation
 
 ## Java - PingExecutable
-An executable jar that can be ran with "java -jar PingLib.jar"
+An executable jar that can be ran with "java -jar PingExecutable.jar"
 
 <b> It supports 6 arguments: </b> <br>
   &nbsp;&nbsp;&nbsp;&nbsp; <b>-p</b>   &nbsp;&nbsp;&nbsp;&nbsp; specify a port "-p 25566" (default 25565) <br>
